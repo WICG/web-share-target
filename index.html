@@ -298,12 +298,12 @@ https://example.org/includinator/share.html?name=My+News&amp;link=http%3A%2F%2Fe
               <li>[=List/For each=] |member:string| of « "title", "text", "url"
               »:
                 <ol>
-                  <li>If |target|["param"] doesn't have a property |member|,
+                  <li>If |target|["params"] doesn't have a property |member|,
                   continue.
                   </li>
-                  <li>If |target|["param"][member] is not a [=string=], return.
+                  <li>If |target|["params"][|member|] is not a [=string=], return.
                   </li>
-                  <li>Set |params|[member] to |target|["param"][member].
+                  <li>Set |params|[|member|] to |target|["params"][|member|].
                   </li>
                 </ol>
               </li>
